@@ -5,7 +5,8 @@ This is a private and non-public link to the Chrome extension store. Please do n
 ```base64
 aHR0cHM6Ly9jaHJvbWUuZ29vZ2xlLmNvbS93ZWJzdG9yZS9kZXRhaWwvbW9waGJrcGZtbmdua25nZmVscGdoam1mZm9pZGhlbWwv
 ```
-// 商店审核中
+// Currently under review by the Google extension Store.
+
 
 ##### A bit of life experience.
 There is a saying in China called _"闷声发大财"_.
