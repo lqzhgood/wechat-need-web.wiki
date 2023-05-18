@@ -6,5 +6,8 @@ This is a private and non-public link to the Chrome extension store. Please do n
 aHR0cHM6Ly9jaHJvbWUuZ29vZ2xlLmNvbS93ZWJzdG9yZS9kZXRhaWwvbW9waGJrcGZtbmdua25nZmVscGdoam1mZm9pZGhlbWwv
 ``` 
 
+MS Edge 死活通不过，说测试人员无法测试。
+
+
 ##### A bit of life experience.
 There is a saying in China called _"闷声发大财"_.
