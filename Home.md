@@ -8,6 +8,9 @@ aHR0cHM6Ly9jaHJvbWUuZ29vZ2xlLmNvbS93ZWJzdG9yZS9kZXRhaWwvbW9waGJrcGZtbmdua25nZmVs
 
 # Edge
 aHR0cHM6Ly9taWNyb3NvZnRlZGdlLm1pY3Jvc29mdC5jb20vYWRkb25zL2RldGFpbC93ZWNoYXRuZWVkd2ViL2ltamFlZ2JnbGxtYm9ubGRiamRjZGVjZHBkZW5wYmZk
+
+# Firefox
+aHR0cHM6Ly9hZGRvbnMubW96aWxsYS5vcmcvemgtQ04vZmlyZWZveC9hZGRvbi93ZWNoYXQtbmVlZC13ZWIv
 ``` 
 
 
