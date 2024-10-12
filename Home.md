@@ -4,7 +4,7 @@ This is a private and non-public link to the Chrome extension store. Please do n
 
 ```base64
 # Chrome
-aHR0cHM6Ly9jaHJvbWUuZ29vZ2xlLmNvbS93ZWJzdG9yZS9kZXRhaWwvbW9waGJrcGZtbmdua25nZmVscGdoam1mZm9pZGhlbWwv
+aHR0cHM6Ly9jaHJvbWV3ZWJzdG9yZS5nb29nbGUuY29tL2RldGFpbC93ZWNoYXQtbmVlZC13ZWIvbW9waGJrcGZtbmdua25nZmVscGdoam1mZm9pZGhlbWw
 
 # Edge
 aHR0cHM6Ly9taWNyb3NvZnRlZGdlLm1pY3Jvc29mdC5jb20vYWRkb25zL2RldGFpbC93ZWNoYXRuZWVkd2ViL2ltamFlZ2JnbGxtYm9ubGRiamRjZGVjZHBkZW5wYmZk
