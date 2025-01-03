@@ -1,5 +1,5 @@
 > [!CAUTION]
-> This extension will cause your account to be warned by Tencent. https://github.com/lqzhgood/wechat-need-web/issues/43
+> This extension will cause your account to be warned by Tencent. [#43](https://github.com/lqzhgood/wechat-need-web/issues/43)
 
 Reading documents is a good habit, congratulations on discovering an Easter egg.
 
