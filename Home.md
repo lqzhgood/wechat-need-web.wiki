@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This extension will cause your account to be warned by Tencent. https://github.com/lqzhgood/wechat-need-web/issues/43
+
 Reading documents is a good habit, congratulations on discovering an Easter egg.
 
 This is a private and non-public link to the Chrome extension store. Please do not share it anywhere. If it is found to be spread, I will take it down.
